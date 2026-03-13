@@ -1,0 +1,30 @@
+import logo from './logo.svg';
+import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom'
+
+import './App.css';
+import './css/index.scss'
+import Index from './pages/Index';
+import Sub from './pages/Sub';
+import Header from './comp/Header';
+
+{/* 
+      comp (Header/Main  /  List/Item/View)
+      pages (index / sub)  
+*/}
+
+function App() {
+  return (
+    <Router>
+      <Header/>
+      <main>
+        <Routes>
+          <Route path="/" element={<Index />} />
+          <Route path="/sub/:type" element={<Sub />} />
+        </Routes>
+      </main>
+      <footer></footer>
+    </Router>
+  );
+}
+
+export default App;

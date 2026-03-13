@@ -1,0 +1,30 @@
+@import url('./common.css');
+
+main{ 
+    max-width: 60%;
+    margin: 0px auto;
+    
+}
+
+h2{
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 60px;
+    text-transform: capitalize;
+}
+
+.list{
+    >div{
+        display: flex;
+        flex-wrap: wrap;
+        text-align: center;
+        justify-content: center;
+        gap: 20px;
+        figure{
+            figcaption{
+                width: 100px; height: 30px;
+                
+            }
+        }
+    }
+}

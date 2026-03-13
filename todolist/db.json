@@ -1,0 +1,25 @@
+{
+  "todolist": [
+    {
+      "id": "cb43",
+      "todo": "sdfdf",
+      "done": false
+    },
+    {
+      "id": "a0a4",
+      "todo": "gfhg",
+      "done": false
+    },
+    {
+      "id": "961f",
+      "todo": "sd",
+      "done": false
+    },
+    {
+      "id": "05c1",
+      "todo": "dsfegf",
+      "done": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
